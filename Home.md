@@ -7,9 +7,14 @@ http://www.codeproject.com/Tips/1055834/Cross-platform-Visual-Memory-Tracker
 
 Example with manual and compiler automated instrumentation in three views:
 
+**Chrome Tracing:**
 ![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-chrome.PNG)
-![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-GraphViz.svgz)
-![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT.PNG)
-![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT2.PNG)
+
+**GraphViz:**
+![GraphViz](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-gv.png)
+
+**QtCreator Profiler:**
+![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT.PNG)
+![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT2.PNG)
 
 
