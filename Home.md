@@ -13,8 +13,11 @@ Example with manual and compiler automated instrumentation in three views:
 **GraphViz:** (-f gv)
 ![GraphViz](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-gv.png)
 
-**Windows Performance Analyzer:** (use wprui)
+**Windows Performance Analyzer:** (see readme)
 ![WPA](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/WPA.png)
+
+**MAC XCode Instruments:** (see readme)
+![XCode](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/XCodeInstruments.png)
 
 **QtCreator Profiler:** (-f qt)
 ![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT.PNG)
