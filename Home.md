@@ -24,5 +24,6 @@ Manual and compiler automated instrumentation in different views:
 ![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT2.PNG)
 
 Details on how to get these views for your data are in the README.txt
+
 Please don't hesitate to contact me personally.
 alexander.a.raud@intel.com
