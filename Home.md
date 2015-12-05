@@ -26,4 +26,4 @@ Manual and compiler automated instrumentation of **your code in different views*
 Details on how to get these views for your data are in the [Readme.txt](https://github.com/01org/IntelSEAPI)
 
 Please don't hesitate to contact me personally.
-alexander.a.raud <at> <my company>.com
+alexander.a.raud "at" "my company".com
