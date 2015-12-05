@@ -1,6 +1,6 @@
 Welcome to the Intel® Single Event API (Intel® SEAPI) wiki!
 
-Here is what you can do with Intel(R) SEAPI:
+Here is what you can do with Intel® SEAPI:
 
 Memory tracker:
 http://www.codeproject.com/Tips/1055834/Cross-platform-Visual-Memory-Tracker
