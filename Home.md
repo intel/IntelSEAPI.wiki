@@ -1,4 +1,4 @@
-Welcome to the Intel(R) Single Event API (Intel(R) SEAPI) wiki!
+Welcome to the Intel® Single Event API (Intel® SEAPI) wiki!
 
 Here is what you can do with Intel(R) SEAPI:
 
