@@ -5,7 +5,7 @@ Here is what you can do with Intel(R) SEAPI:
 Memory tracker:
 http://www.codeproject.com/Tips/1055834/Cross-platform-Visual-Memory-Tracker
 
-Manual and compiler automated instrumentation in different views:
+Manual and compiler automated instrumentation of your code in different views:
 
 **chrome://tracing viewer:** (-f gt)
 ![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-chrome.PNG)
