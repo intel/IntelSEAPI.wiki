@@ -7,7 +7,7 @@ http://www.codeproject.com/Tips/1055834/Cross-platform-Visual-Memory-Tracker
 
 Manual and compiler automated instrumentation in different views:
 
-**Chrome Tracing:** (-f gt)
+**chrome://tracing viewer:** (-f gt)
 ![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-chrome.PNG)
 
 **GraphViz:** (-f gv)
