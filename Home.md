@@ -23,6 +23,9 @@ Manual and compiler automated instrumentation of **your code in different views*
 ![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT.PNG)
 ![QTCreator](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-QT2.PNG)
 
+**Visual Studio DGML:** (-f dgml)
+![DGML](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/DGML.png)
+
 Details on how to get these views for your data are in the [Readme.txt](https://github.com/01org/IntelSEAPI)
 
 Please don't hesitate to contact me personally.
