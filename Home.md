@@ -27,6 +27,7 @@ Manual and compiler automated instrumentation of **your code in different views*
 ![DGML](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/DGML.png)
 
 Details on how to get these views for your data are in the [Readme.txt](https://github.com/01org/IntelSEAPI)
+
 Or you can start with [Getting started](https://github.com/01org/IntelSEAPI/wiki/Getting-started)
 
 Please don't hesitate to contact me personally.
