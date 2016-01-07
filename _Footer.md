@@ -1,1 +1,1 @@
-# [Like us on Facebook!](https://www.facebook.com/IntelSEAPI)
+# [Like us on Facebook and Share!](https://www.facebook.com/IntelSEAPI)
