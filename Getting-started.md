@@ -9,7 +9,7 @@
 
     b) For C++ application [itt_notify.hpp](https://github.com/01org/IntelSEAPI/blob/master/itt_notify.hpp) is at your service (described below)
 
-# Mark up:
+# C++ Mark up:
 
 **ITT_FUNCTION_TASK()** - put this macro at the very beginning of your function and the time of this function will be measured
 
