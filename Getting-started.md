@@ -9,6 +9,7 @@
 
     b) For C++ application [itt_notify.hpp](https://github.com/01org/IntelSEAPI/blob/master/itt_notify.hpp) is at your service (described below)
 5. Link your project with ittnotify library from bin folder
+6. See [README.txt](https://github.com/01org/IntelSEAPI/blob/master/README.txt) for details on profiling under different tools
 
 # C++ Mark up:
 
