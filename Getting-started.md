@@ -8,6 +8,7 @@
     a) For pure C project use itt_notify: https://software.intel.com/en-us/node/544201
 
     b) For C++ application [itt_notify.hpp](https://github.com/01org/IntelSEAPI/blob/master/itt_notify.hpp) is at your service (described below)
+5. Link your project with ittnotify library from bin folder
 
 # C++ Mark up:
 
