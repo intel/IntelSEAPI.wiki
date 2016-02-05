@@ -49,4 +49,23 @@ Exception is 'Task' - shown as task on separate lane that lasts until next 'Task
 
 **void track()** restores attribution to normal
 
-Examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/java/IntelSEAPI.java
+Example can be found here: https://github.com/01org/IntelSEAPI/blob/master/java/IntelSEAPI.java
+
+# Python mark up:
+
+**def counter(self, name, value, timestamp = 0)** - Allows to draw overtime graphs
+
+**def task(self, name, id = 0, parent = 0)** - for 'with' statement - defines scope of the task
+
+**def marker(self, text, scope = scope_process, timestamp = 0, id = 0)** - an event without duration, usually drawn as vertical line, scopes are: scope_global (over whole timeline), scope_process (over current process), scope_thread (only in current thread lane)
+Exception is 'scope_task' - shown as task on separate lane that lasts until next 'Task' marker from this thread
+
+**id & parent** arguments allow linking events together
+
+**timestamp** allows handling external source of events. When zero, the event takes the time of the call
+
+**def task_submit(self, name, timestamp, dur, id = 0, parent = 0)** - Allows streaming tasks from external source
+
+**def track(self, group, name)** - for 'with' statement. All events (of current thread) inside this scope are attributed to pseudo process with name 'group' and pseudo thread named 'name'. 'group == None' leaves events attributed to calling process. But 'name' is mandatory.
+
+Example is here: https://github.com/01org/IntelSEAPI/blob/master/runtool/sea.py
