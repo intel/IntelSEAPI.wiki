@@ -11,7 +11,7 @@
 5. Link your project with ittnotify library from bin folder
 6. See [README.txt](https://github.com/01org/IntelSEAPI/blob/master/README.txt) for details on profiling under different tools
 
-# C++ Mark up:
+# C++ mark up:
 
 **ITT_FUNCTION_TASK()** - put this macro at the very beginning of your function and the time of this function will be measured
 
@@ -22,8 +22,31 @@
 **ITT_SCOPE_REGION(name)** - region (or frame) can be used for 'meta' tasks, in some viewers they will have different from tasks representation
 
 **ITT_MARKER(name, scope)** - an event without duration, usually drawn as vertical line, scopes are: scope_global (over whole timeline), scope_process (over current process), scope_thread (only in current thread lane)
-Exception is 'scope_task' - shown as task that lasts until next similar call from this thread
+Exception is 'scope_task' - shown as task on separate lane that lasts until next 'Task' marker from this thread
 
 **ITT_COUNTER(name, value)** - Allows to draw overtime graphs
 
 All examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/main.cpp
+
+# Java mark up:
+
+**void taskBegin(String name, long id, long parent)** - To mark the start time of a task.
+
+**void taskEnd()** - End of the task. Ends must form proper stack with Begins. B B E E - Right. B E B E - Wrong.
+
+**void marker(String text, Scope scope, long timestamp, long id)** - An event without duration, usually drawn as vertical line, scopes are: Global (over whole timeline), Process (over current process), Thread (only in current thread lane)
+Exception is 'Task' - shown as task on separate lane that lasts until next 'Task' marker from this thread
+
+**id & parent** arguments are optional everywhere, leave 0 unless you want to link events together
+
+**void counter(String name, double value, long timestamp)** - Allows to draw overtime graphs
+
+**timestamp** allows handling external source of events. When zero, the event takes the time of the call
+
+**void taskSubmit(String name, long timestamp, long dur, long id, long parent)** - Allows streaming tasks from external source
+
+**void track(String group, String name)** - All events (of current thread) after this call are attributed to pseudo process with name 'group' and pseudo thread named 'name'. 'group == null' leaves events attributed to calling process. But 'name' is mandatory.
+
+**void track()** restores attribution to normal
+
+Examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/java/IntelSEAPI.java
