@@ -32,7 +32,7 @@ All examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/
 
 **void taskBegin(String name, long id, long parent)** - To mark the start time of a task.
 
-**void taskEnd()** - End of the task. Ends must form proper stack with Begins. B B E E - Right. B E B E - Wrong.
+**void taskEnd()** - End of the task. Ends must form proper stack with Begins.
 
 **void marker(String text, Scope scope, long timestamp, long id)** - An event without duration, usually drawn as vertical line, scopes are: Global (over whole timeline), Process (over current process), Thread (only in current thread lane)
 Exception is 'Task' - shown as task on separate lane that lasts until next 'Task' marker from this thread
