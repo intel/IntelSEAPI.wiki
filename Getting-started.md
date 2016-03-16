@@ -26,7 +26,30 @@ Exception is 'scope_task' - shown as task on separate lane that lasts until next
 
 **ITT_COUNTER(name, value)** - Allows to draw overtime graphs
 
-All examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/main.cpp
+**Simple example:**
+    
+    #include "itt_notify.hpp"
+
+    ITT_DOMAIN("my_domain");
+
+    void MyFn(int a, std::string b)
+    {
+        ITT_FUNCTION_TASK();
+        ITT_ARG("a", a);
+        ITT_ARG("b", b);
+
+        for (size_t i = 0; i < 5; ++i)
+        {
+            ITT_SCOPE_TASK("Loop");
+            ITT_ARG("i", i);
+
+            ITT_COUNTER("i", i);
+        }
+        
+        ITT_MARKER("broke out of loop", scope_thread);
+    }
+
+More examples can be found here: https://github.com/01org/IntelSEAPI/blob/master/main.cpp
 
 # Java mark up:
 
