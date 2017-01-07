@@ -22,6 +22,27 @@ in /deps/v8/src/third_party/vtune/vtune-jit.cc file, function "void VTUNEJITInte
 to
 `Handle<UnboundScript> script = event->script;`
 
+Add next lines in /src/node.cc
+
+    #include "v8-vtune.h" // located in \deps\v8\src\third_party\vtune
+
+    void Init(...) {
+        …
+        V8::SetFlagsFromCommandLine(&v8_argc, const_cast(v8_argv), true);
+        vTune::InitializeVtuneForV8();
+    } 
+ 
+Add 1 line in /node.gyp file:
+
+    'target_name': 'node',
+    'type': 'executable',
+    'dependencies': [
+        'node_js2c#host',
+        'deps/v8/src/third_party/vtune/v8vtune.gyp:v8_vtune',
+    ], 
+ 
+Run "vcbuild.bat nosign" located in root folder
+
 Then:
 
 $ ./configure --enable-vtune-profiling
