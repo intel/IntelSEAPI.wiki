@@ -33,4 +33,6 @@ Run cmd with Administrative rights:
 
 python sea_runtool.py -b ..\build_win\bin -o path_where_to_put_the_trace -f gt --stacks ! node_source\node.exe your_script.js
 
-You will get the trace
+You will get the trace.
+
+> Special thanks to Sergey Neimushchev for enabling of node.js profiling in Intel® Single Event API!
