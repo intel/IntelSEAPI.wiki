@@ -1,0 +1,36 @@
+# Node.js profiling (Windows only)
+
+## 1. Prepare node.js
+
+You need to build it from source after making next changes:
+
+in deps/v8/include/v8.h file change:
+
+`Handle<Script> script;`
+to
+`Handle<UnboundScript> script;`
+
+in deps/v8/src/log.cc file, function "void JitLogger::LogRecordedBuffer(...)", change
+
+`event.script = ToApiHandle<v8::UScript>(script_handle);`
+to
+`event.script = ToApiHandle<v8::UnboundScript>(script_handle);`
+
+in /deps/v8/src/third_party/vtune/vtune-jit.cc file, function "void VTUNEJITInterface::event_handler(const v8::JitCodeEvent* event)", change:
+
+`Handle<Script> script = event->script;`
+to
+`Handle<UnboundScript> script = event->script;`
+
+Then:
+
+$ ./configure --enable-vtune-profiling
+$ ./make
+
+## 2. Run your script
+
+Run cmd with Administrative rights:
+
+python sea_runtool.py -b ..\build_win\bin -o path_where_to_put_the_trace -f gt --stacks ! node_source\node.exe your_script.js
+
+You will get the trace
