@@ -37,4 +37,4 @@ You will get the trace:
 
 ![nodejs](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/nodejs.png)
 
-> Special thanks to Sergey Neimushchev for enabling of node.js profiling in Intel® Single Event API!
+> Special thanks to [Sergey Neimushchev](https://github.com/srgynmv) for enabling of node.js profiling in Intel® Single Event API!
