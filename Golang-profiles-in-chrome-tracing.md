@@ -54,3 +54,5 @@ python sea_runtool.py -f gt --input trace_symbolized.pprof
 You will get the trace, visit chrome://tracing and load it:
 
 ![pprof](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/pprof.png)
+
+> Special thanks to [Kolistratova Daria](www.facebook.com/daria.kolistratova.1) for enabling of Golang profiling in Intel® Single Event API!
