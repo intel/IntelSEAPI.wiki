@@ -1,3 +1,4 @@
+# View golang profiles in chrome tracing viewer!
 ## 1. Collect pprof trace
 
 You need to start profiling in your go code:
