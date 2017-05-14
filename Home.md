@@ -7,6 +7,9 @@ http://www.codeproject.com/Tips/1055834/Cross-platform-Visual-Memory-Tracker
 
 Manual and compiler automated instrumentation of **your code in different views**:
 
+**RAD Game Tools' Telemetry:** (-f rad)
+![RAD Telemetry](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/RadTelemetry.PNG)
+
 **chrome://tracing viewer:** (-f gt)
 ![chrome](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/SEA-chrome.PNG)
 
