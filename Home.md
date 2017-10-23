@@ -32,3 +32,5 @@ Manual and compiler automated instrumentation of **your code in different views*
 Details on how to get these views for your data are in the [Readme.txt](https://github.com/01org/IntelSEAPI)
 
 Or you can start with [Getting started](https://github.com/01org/IntelSEAPI/wiki/Getting-started)
+
+# Extended package for Intel employees: [goto/isea](http://goto.intel.com/isea)
