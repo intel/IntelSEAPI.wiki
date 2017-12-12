@@ -55,4 +55,4 @@ You will get the trace, visit chrome://tracing and load it:
 
 ![pprof](https://raw.githubusercontent.com/01org/IntelSEAPI/master/wiki/pprof.png)
 
-> Special thanks to [Kolistratova Daria](https://github.com/dkolistr) for enabling of Golang profiling in Intel® Single Event API!
+> Special thanks to [Kolistratova Daria](https://github.com/dkolistratova) for enabling of Golang profiling in Intel® Single Event API!
