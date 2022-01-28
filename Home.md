@@ -1,5 +1,7 @@
 Welcome to the Intel® Single Event API (Intel® SEAPI) wiki!
 
+**Disclaimer: this product does not maintain the release cycle. Build and use on your own risk.**
+
 Here is what you can do with Intel® SEAPI:
 
 Memory tracker:
